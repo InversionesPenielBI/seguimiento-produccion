@@ -13,5 +13,5 @@ window.FIREBASE_PRODUCCION = {
   storageBucket: 'produccion-mosquera.firebasestorage.app',
   messagingSenderId: '734897777645',
   appId: '1:734897777645:web:56d4765a398316a52195e4',
-  migracion: true,
+  migracion: false,
 };
